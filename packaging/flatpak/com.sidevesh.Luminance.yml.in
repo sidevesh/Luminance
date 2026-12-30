@@ -1,6 +1,6 @@
 app-id: com.sidevesh.Luminance
 runtime: org.gnome.Platform
-runtime-version: '49'
+runtime-version: '51'
 sdk: org.gnome.Sdk
 command: com.sidevesh.Luminance
 finish-args:
@@ -25,6 +25,7 @@ modules:
     buildsystem: autotools
     config-opts:
       - --disable-udev
+      - CFLAGS=-Wno-error=unused-but-set-variable
     sources:
       - type: git
         url: https://github.com/rockowitz/ddcutil.git

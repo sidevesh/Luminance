@@ -273,7 +273,7 @@ git remote set-url --push origin git@github.com:flathub/com.sidevesh.Luminance.g
     ```
 3.  Install the required GNOME Runtime and SDK:
     ```bash
-    flatpak install org.gnome.Platform//49 org.gnome.Sdk//49
+    flatpak install org.gnome.Platform//51 org.gnome.Sdk//51
     ```
 
 ### Build and Install Locally
